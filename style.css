@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.calculator {
+    background: white;
+    width: 320px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Display */
+#display {
+    border: 2px solid #333;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: right;
+    font-size: 24px;
+    background: #fafafa;
+}
+
+/* Number Grid */
+.number-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.number-buttons button {
+    padding: 15px;
+    font-size: 18px;
+    background: #d9d9d9;
+    /* เทา */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Equals */
+.equals {
+    background: #4CAF50 !important;
+    /* เขียว */
+    color: white;
+}
+
+/* Operator buttons (Flexbox) */
+.operator-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.operator {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    background: #2196F3;
+    /* น้ำเงิน */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Clear */
+.clear {
+    background: #f44336;
+    /* แดง */
+    color: white;
+}
+
+/* History */
+.history {
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+#history-list {
+    max-height: 100px;
+    overflow-y: auto;
+    font-size: 14px;
+}
+
+#history-list div {
+    padding: 3px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+    .calculator {
+        width: 100%;
+    }
+}
